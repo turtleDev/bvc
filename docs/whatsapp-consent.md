@@ -118,10 +118,11 @@ https://volleyblr.in/terms.html पढ़ चुके हैं, और अप�
   on Sunday" is the wrong shape; "Sunday session, hosted by me" is the right one.
 - **Never clear the group history.** It's your evidence. If you ever need to
   prove someone accepted the terms, it lives in this chat. Members can ask to be
-  removed from the group and off any list you keep, but nobody can delete
-  messages already sent — don't promise otherwise.
-- **Don't delete game posts** — the player list for a given date is the record of
-  who was there.
+  removed from the group and off any list you keep, but don't promise you can
+  remove every copy of a message already sent.
+- **Keep the original game announcement and the final player list.** Once
+  you've posted an updated list, you can delete the previous list update
+  for everyone to keep the chat compact.
 - New member who hasn't replied "agree" → don't add them to a list yet. Nudge them.
 - If someone says they're under 18, they can't play. No exceptions, and it's not
   personal — a minor can't give valid consent, so a waiver from them is worthless.
