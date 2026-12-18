@@ -56,10 +56,8 @@ about it.
 3. **Announce the game at least two days ahead if you can.** Even people who
    are keen to play may struggle to make it at a few hours' notice.
 4. **Create the game on Playo.** Share the link in '[VB] Games' on WhatsApp
-   along with your payment QR. Put your name on the post. You're arranging
-   this session independently. Tell players how you confirm slots and handle
-   cancellations before they pay.
-5. **Start a player list.** It's optional, but highly recommended. People
+   along with your payment QR. Put your name on the post. .
+5. **Start a [player list](#player-list).** It's optional, but highly recommended. People
    can see where you're playing, what it costs, who's coming and how many
    places are left without opening a link. Seeing a few familiar names can
    be all it takes to give someone the confidence to join.
